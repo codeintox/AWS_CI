@@ -124,6 +124,6 @@ Your Name
 Somenath Acharjee
 Aspiring DevOps Engineer
 
-GitHub: Codeintox
+GitHub: Codeintox/AWS_CI
 
-LinkedIn: 
+
