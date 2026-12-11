@@ -108,7 +108,6 @@ During implementation, the following areas required troubleshooting:
 - Docker container startup and shutdown.
 - CodeDeploy lifecycle hook configuration.
 - AppSpec file configuration.
-- S3 deployment artifact access.
 - AWS KMS encryption permissions.
 - CodePipeline deployment failures.
 
