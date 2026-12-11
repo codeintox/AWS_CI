@@ -38,19 +38,19 @@ CI/CD Workflow
 
 Project Structure
 
-AWS-CICD/
+AWS-CI/
+├── DeploymentEvidence.pdf
 ├── Dockerfile
 ├── README.md
 ├── app.py
 ├── appspec.yml
 ├── buildspec.yml
+├── pipelineArchitecture.jpeg
 ├── requirements.txt
-├── scripts/
-│   ├── start_container.sh
-│   ├── stop_container.sh
-│   └── validate.sh
-├── screenshots/
-└── docs/
+├── start_container.sh
+├── stop_container.sh
+├── validate.sh
+
 
 AWS Services Configuration
 
